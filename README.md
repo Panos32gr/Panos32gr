@@ -1,4 +1,4 @@
-# Hi, I'm Angis Panagiotis 👋
+# Hi, I'm Aggis Panagiotis 👋
 
 **Junior software developer and Computer Science student** at Democritus University of Thrace, based in Kavala, Greece.
 
